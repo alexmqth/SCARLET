@@ -1,0 +1,210 @@
+{
+  "provenance": {
+    "metrics": "manuscript_metrics_ZEVH90/score.log: initial, development (pair-excluded), double, family; 2000 grouped draws",
+    "benchmarks": "table/submission/matched.tex: clinical and original-feature, historical table precision",
+    "folds": "Fixed 2, family 2 only (1,620 trees). Historical seed analysis from crossing_family_check_01/audit.log. Columns: fold, initial, family_2, exchanged_family_2, comparable, corrected, reversed. See ordering_audit.json for the primary contrast and original 540-tree analyses.",
+    "sensitivity": "reference_strength_calibration_01/review.log and crossing_family_check_01/fixed_reference_results.md; original forest only for strength curve, donor pooling before selection for forest families"
+  },
+  "metrics": [
+    [
+      "Clinical / report",
+      [
+        0.715,
+        0.6455,
+        0.7847
+      ],
+      [
+        0.7536,
+        0.6765,
+        0.8276
+      ],
+      [
+        0.0993,
+        0.0769,
+        0.1214
+      ]
+    ],
+    [
+      "Frozen image + clinical",
+      [
+        0.7449,
+        0.6879,
+        0.8018
+      ],
+      [
+        0.7792,
+        0.7153,
+        0.8401
+      ],
+      [
+        0.0997,
+        0.0773,
+        0.1211
+      ]
+    ],
+    [
+      "Initial risk",
+      [
+        0.7848523,
+        0.7357478,
+        0.8319084
+      ],
+      [
+        0.816907,
+        0.7620302,
+        0.8715227
+      ],
+      [
+        0.0928755,
+        0.0720937,
+        0.1132203
+      ]
+    ],
+    [
+      "Development-selected",
+      [
+        0.7899166,
+        0.7396648,
+        0.8378503
+      ],
+      [
+        0.8229338,
+        0.7673282,
+        0.8771006
+      ],
+      [
+        0.0920923,
+        0.0715248,
+        0.1123583
+      ]
+    ],
+    [
+      "Fixed 2, original",
+      [
+        0.8006501,
+        0.7496282,
+        0.8480926
+      ],
+      [
+        0.8350126,
+        0.7806631,
+        0.8861539
+      ],
+      [
+        0.0913663,
+        0.0710436,
+        0.1116251
+      ]
+    ],
+    [
+      "Fixed 2, family 2",
+      [
+        0.8012932,
+        0.7516418,
+        0.848647
+      ],
+      [
+        0.836791,
+        0.7830042,
+        0.8876156
+      ],
+      [
+        0.0912516,
+        0.0709502,
+        0.1114486
+      ]
+    ]
+  ],
+  "folds": [
+    [
+      1,
+      0.77172665,
+      0.78307313,
+      0.75146538,
+      1373,
+      36,
+      18
+    ],
+    [
+      2,
+      0.78863018,
+      0.81959738,
+      0.80183736,
+      1285,
+      53,
+      23
+    ],
+    [
+      3,
+      0.7520735,
+      0.77345347,
+      0.7238557,
+      1362,
+      49,
+      27
+    ],
+    [
+      4,
+      0.78223199,
+      0.77036657,
+      0.73043118,
+      1231,
+      8,
+      20
+    ],
+    [
+      5,
+      0.85312445,
+      0.88621998,
+      0.8194778,
+      1256,
+      73,
+      20
+    ],
+    [
+      "Pooled",
+      0.78485235,
+      0.80129323,
+      0.76248,
+      6507,
+      219,
+      108
+    ]
+  ],
+  "strength": [
+    [
+      0,
+      0.7848523486
+    ],
+    [
+      0.5,
+      0.791180772
+    ],
+    [
+      1,
+      0.792423609
+    ],
+    [
+      2,
+      0.8006500642
+    ]
+  ],
+  "family": [
+    [
+      "Family 1",
+      0.799068288
+    ],
+    [
+      "Family 2",
+      0.801293227
+    ],
+    [
+      "Family 3",
+      0.798039854
+    ],
+    [
+      "All trees",
+      0.798379265
+    ]
+  ]
+}

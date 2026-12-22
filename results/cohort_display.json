@@ -1,0 +1,32 @@
+{
+  "source": "Study assembly and status from Methods, Table 1 and the original flow diagram. The two fold matrices reproduce the integer heights of the original vector Supplementary Fig. 4. Their margins agree with Table 1. NYHA missing counts come from the archived cohort characteristics export.",
+  "flow": [912, 743, 726, 722, 719],
+  "identity_groups": 713,
+  "identity_groups_by_lvef": [573, 136],
+  "reported_lge_present": [431, 387, 43],
+  "all_followup_events": [96, 78, 16],
+  "three_year_flags_by_fold": [3, 1, 2, 1, 5],
+  "flag_source": "Archived marked_event_summary.json, details.marked_test, original five test folds. The union of VF, SCD and the combined aborted SCD/ICD intervention flag is restricted to composite-positive records before day 1095. Counts describe recorded flags, not adjudicated event causes.",
+  "auxiliary": [124, 118],
+  "status_by_1095_days": [63, 388, 268],
+  "follow_up_source": "Table 1, overall and LVEF strata. Status in the order of event by 1095 days, early censoring and event-free at 1095 days. Time from CMR to event or censoring in days, median and quartiles.",
+  "status_lvef": [[49,306,223],[12,81,43]],
+  "follow_up_days": [[667,342,1585],[735,394,1591],[377,254,1427]],
+  "fold_columns": ["LVEF <=35%", "LVEF >35%", "LVEF unavailable"],
+  "examinations": [[122,24,0],[123,20,0],[100,41,2],[120,22,1],[113,29,2]],
+  "events": [[12,2,0],[12,1,0],[10,3,1],[10,2,0],[5,4,1]],
+  "availability_columns": ["all", "LVEF <=35%", "LVEF >35%"],
+  "denominators": [719,578,136],
+  "missing": {
+    "Age": [186,94,89],
+    "Sex": [65,41,24],
+    "BMI": [77,50,26],
+    "NYHA class": [104,74,29],
+    "LVEDV": [48,5,41],
+    "LVESV": [48,5,41],
+    "LVEF": [5,0,0],
+    "LGE status": [60,2,57]
+  },
+  "stage_i_source": "Supplementary Table 1, archived steps at manuscript precision",
+  "stage_i_steps": [0.776, 0.780, 0.783, 0.785]
+}

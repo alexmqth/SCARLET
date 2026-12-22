@@ -1,0 +1,56 @@
+{
+  "source": "Archived fixed_reference_results.md, sections on four-reference pairings, double strength, forest randomness and development reference size. Unit-step fold estimates use the manuscript's existing six-decimal transcription. Counts of comparable pairs come from Supplementary Table 3.",
+  "forest": "Original 540 trees per reference source unless marked pooled",
+  "fold_columns": ["fold", "stage_i", "fixed_1", "fixed_2", "exchanged_2", "comparable_pairs", "selected_lambda"],
+  "folds": [
+    [1, 0.771727, 0.774710, 0.775412, 0.748068, 1373, 1.52],
+    [2, 0.788630, 0.799929, 0.813082, 0.794502, 1285, 0.48],
+    [3, 0.752074, 0.771489, 0.785577, 0.726220, 1362, 0.86],
+    [4, 0.782232, 0.771793, 0.772889, 0.735749, 1231, 0.84],
+    [5, 0.853124, 0.869669, 0.885160, 0.819814, 1256, 0.72]
+  ],
+  "comparison_fields": "Each reported difference is [estimate, 2.5th percentile, 97.5th percentile] for fixed predictions. Null means unavailable. Counts are unweighted strict transitions.",
+  "primary": {
+    "vs_initial": [0.005064, -0.003971, 0.014701],
+    "counts": [84, 38], "exchanged": 0.7797106643302655, "vs_exchange": [0.010205917629296346, -0.001830187561826177, 0.02394232866329105],
+    "replay": "primary_summary.json, pooled.primary"
+  },
+  "half_panel": {
+    "source": "Supplementary Table 4 and fixed_reference_results.md, reciprocal group split.",
+    "step_sizes": [0.92, 0.20, 0.10, 0.90, 0.68],
+    "point": 0.787742807,
+    "vs_initial": [0.002890, -0.003265, 0.009314]
+  },
+  "replicates_540": {
+    "source": "Supplementary Table 4 and fixed_reference_results.md, Forest randomness at fixed strength.",
+    "individual": [0.797322824, 0.797512387, 0.796814960],
+    "log_hazard_average": 0.799358759
+  },
+  "fixed_1": {
+    "vs_initial": [0.007571, -0.001382, 0.017667],
+    "counts": [101, 46], "exchanged": 0.780773,
+    "vs_exchange": [0.011651, 0.001838, 0.022760]
+  },
+  "fixed_2": {
+    "vs_initial": [0.015798, -0.000872, 0.034845],
+    "counts": [206, 104], "exchanged": 0.761519,
+    "vs_exchange": [0.039132, 0.015930, 0.064679]
+  },
+  "pooled_4860": {
+    "vs_initial": [0.013527, -0.002191, 0.031091],
+    "counts": [207, 109], "exchanged": 0.760613769
+  },
+  "reference_selection_at_unit_step": {
+    "source": "Archived fixed_reference_results.md, Sensitivity to reference pairing, original five folds. All arms use the two-vote rule.",
+    "lower_overlap": 0.792424,
+    "higher_overlap": 0.783701,
+    "ignore_overlap": 0.789247,
+    "lower_minus_higher": [0.008723, 0.001994, 0.016497],
+    "lower_minus_ignore": [0.003177, -0.001976, 0.008626]
+  },
+  "pair_excluded_banks": {
+    "step_sizes": [0, 1, 2],
+    "larger": [0.747126, 0.748665, 0.744589],
+    "smaller": [0.695936, 0.703005, 0.688966]
+  }
+}

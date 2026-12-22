@@ -1,0 +1,83 @@
+{
+  "folds": [
+    {
+      "fold": 1,
+      "examinations": 146,
+      "min_changed": 146,
+      "max_changed": 146,
+      "assignments": 4672,
+      "total_assignments": 4672,
+      "max_abs_error": 2.220446049250313e-16
+    },
+    {
+      "fold": 2,
+      "examinations": 143,
+      "min_changed": 142,
+      "max_changed": 142,
+      "assignments": 4544,
+      "total_assignments": 4576,
+      "max_abs_error": 1.249000902703301e-16
+    },
+    {
+      "fold": 3,
+      "examinations": 143,
+      "min_changed": 142,
+      "max_changed": 142,
+      "assignments": 4544,
+      "total_assignments": 4576,
+      "max_abs_error": 1.6653345369377348e-16
+    },
+    {
+      "fold": 4,
+      "examinations": 143,
+      "min_changed": 143,
+      "max_changed": 143,
+      "assignments": 4576,
+      "total_assignments": 4576,
+      "max_abs_error": 1.3877787807814457e-16
+    },
+    {
+      "fold": 5,
+      "examinations": 144,
+      "min_changed": 142,
+      "max_changed": 142,
+      "assignments": 4544,
+      "total_assignments": 4608,
+      "max_abs_error": 1.6653345369377348e-16
+    }
+  ],
+  "assignments": 22880,
+  "total_assignments": 23008,
+  "min_changed": 715,
+  "max_changed": 715,
+  "primary_exchange": [
+    0.7797106643302655,
+    0.7311431480687285,
+    0.8263909593191591
+  ],
+  "primary_minus_exchange": [
+    0.010205917629296346,
+    -0.001830187561826177,
+    0.023942328663290942
+  ],
+  "seeded": [
+    0.7904011304432935,
+    0.7400474160466083,
+    0.8376097766107063
+  ],
+  "seeded_minus_initial": [
+    0.005548781849859963,
+    -0.004362099552724791,
+    0.01538203475874295
+  ],
+  "seeded_exchange": [
+    0.7820382530909374,
+    0.7321941656158327,
+    0.8293673437715297
+  ],
+  "seeded_minus_exchange": [
+    0.00836287735235608,
+    -0.002510329365739905,
+    0.020302764909378594
+  ]
+}

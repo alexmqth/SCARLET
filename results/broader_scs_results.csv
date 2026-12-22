@@ -1,0 +1,273 @@
+dataset,method,input,stratum,metric,point,CI95_low,CI95_high,valid_draws,invalid_draws,requested_draws,source,note
+SCS,CoxPH,EC,overall,Uno_p_1095,nan,,,0,2000,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,CoxPH,EC,overall,AUC_p_365,nan,,,0,2000,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,CoxPH,EC,overall,AUC_p_730,nan,,,0,2000,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,CoxPH,EC,overall,AUC_p_1095,nan,,,0,2000,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,CoxPH,EC,overall,Mean_AUC_1_2_3y,nan,,,0,2000,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,CoxPH,EC,overall,Brier_p_1095,nan,,,0,2000,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,CoxPH,EC,overall,IBS_365_1095,nan,,,0,2000,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,RSF,EC,overall,Uno_p_1095,0.7082933203670807,0.6341301562734116,0.7789239590551815,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,RSF,EC,overall,AUC_p_365,0.7072062600378042,0.6102429579675624,0.8032120990204357,1980,20,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,RSF,EC,overall,AUC_p_730,0.7573567838426786,0.6784135158654213,0.8344736071242054,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,RSF,EC,overall,AUC_p_1095,0.7447359720873987,0.6644112623617033,0.8193707299371705,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,RSF,EC,overall,Mean_AUC_1_2_3y,0.7364330053226272,0.6665773059951786,0.8075474230010429,1980,20,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,RSF,EC,overall,Brier_p_1095,0.10007092913032482,0.0780553432337123,0.12193206241773047,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,RSF,EC,overall,IBS_365_1095,0.07784759866710163,0.0604658052337669,0.09573332414068306,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,SVM,EC,overall,Uno_p_1095,nan,,,0,2000,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,SVM,EC,overall,AUC_p_365,nan,,,0,2000,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,SVM,EC,overall,AUC_p_730,nan,,,0,2000,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,SVM,EC,overall,AUC_p_1095,nan,,,0,2000,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,SVM,EC,overall,Mean_AUC_1_2_3y,nan,,,0,2000,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,SVM,EC,overall,Brier_p_1095,nan,,,0,2000,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,SVM,EC,overall,IBS_365_1095,nan,,,0,2000,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,RegCox,EC,overall,Uno_p_1095,0.6633745929406973,0.5885074405301916,0.7361371854081068,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,RegCox,EC,overall,AUC_p_365,0.7142693187203714,0.6156732313815123,0.8044430155878077,1980,20,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,RegCox,EC,overall,AUC_p_730,0.7086947495377279,0.6324671870644402,0.7847624954202177,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,RegCox,EC,overall,AUC_p_1095,0.6919852857051356,0.6130623664290272,0.766907034796569,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,RegCox,EC,overall,Mean_AUC_1_2_3y,0.7049831179877449,0.6312011988146217,0.7734496580298574,1980,20,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,RegCox,EC,overall,Brier_p_1095,0.10175883965630828,0.07844455214300797,0.12658474828574984,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,RegCox,EC,overall,IBS_365_1095,0.08054804978922585,0.06260748006161942,0.09903722922410887,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,GBSA,EC,overall,Uno_p_1095,0.6702990005107656,0.5976226734058179,0.7426170860788947,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,GBSA,EC,overall,AUC_p_365,0.6834832775280967,0.6048536834023168,0.7565190956221215,1980,20,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,GBSA,EC,overall,AUC_p_730,0.698508953615747,0.6192297536409718,0.7701336161683475,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,GBSA,EC,overall,AUC_p_1095,0.6848967845256266,0.6047707526002322,0.7638006066352595,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,GBSA,EC,overall,Mean_AUC_1_2_3y,0.6889630052231568,0.6203371892564613,0.7547789052820733,1980,20,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,GBSA,EC,overall,Brier_p_1095,0.10340618516412417,0.08106187868964454,0.12573395516844418,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,GBSA,EC,overall,IBS_365_1095,0.08118361066815515,0.06364424792831758,0.09972058338168248,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,CoxBoost,EC,overall,Uno_p_1095,0.6746607147473489,0.6035704430988901,0.7397651668876486,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,CoxBoost,EC,overall,AUC_p_365,0.7377437933548424,0.6477003754079551,0.826430399417278,1980,20,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,CoxBoost,EC,overall,AUC_p_730,0.7425572440193905,0.6693327212685347,0.8145192980713565,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,CoxBoost,EC,overall,AUC_p_1095,0.7127720512205554,0.6407698165594243,0.7868198773003998,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,CoxBoost,EC,overall,Mean_AUC_1_2_3y,0.7310243628649294,0.6628357004328828,0.7997270907640491,1980,20,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,CoxBoost,EC,overall,Brier_p_1095,0.09802983872744132,0.0759750507628877,0.11975636441090748,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,CoxBoost,EC,overall,IBS_365_1095,0.07697725510359675,0.05942545448559776,0.09443779818620869,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,XGBoost-Cox,EC,overall,Uno_p_1095,0.6269786996918573,0.5470379399093175,0.7057464199499448,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,XGBoost-Cox,EC,overall,AUC_p_365,0.6402337773313465,0.5422748729853054,0.7318562097050291,1980,20,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,XGBoost-Cox,EC,overall,AUC_p_730,0.6491909958800153,0.5619049736679462,0.7324835699877176,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,XGBoost-Cox,EC,overall,AUC_p_1095,0.6382053486007828,0.5515402261810799,0.7211013913441963,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,XGBoost-Cox,EC,overall,Mean_AUC_1_2_3y,0.6425433739373815,0.5652605820494618,0.7149941304478866,1980,20,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,XGBoost-Cox,EC,overall,Brier_p_1095,0.1064615913695953,0.08327319579800362,0.1291506007121708,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,XGBoost-Cox,EC,overall,IBS_365_1095,0.08258948074470576,0.06434854941877749,0.1015113736794985,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,MLP,EC,overall,Uno_p_1095,0.645920825351706,0.5714651327162655,0.7170089471912975,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,MLP,EC,overall,AUC_p_365,0.6808339269671295,0.5709190078276448,0.783194453700614,1980,20,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,MLP,EC,overall,AUC_p_730,0.699226427744403,0.6202606727620794,0.7747184867770006,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,MLP,EC,overall,AUC_p_1095,0.6723044502671371,0.590233210903392,0.754871691792548,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,MLP,EC,overall,Mean_AUC_1_2_3y,0.6841216016595565,0.6065994348577736,0.7596696138048125,1980,20,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,MLP,EC,overall,Brier_p_1095,0.10372927710630134,0.08055981984898271,0.127259862605997,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,MLP,EC,overall,IBS_365_1095,0.08177576916009024,0.0637921996573935,0.10012323563246593,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,DeepHit,EC,overall,Uno_p_1095,0.5892275440246821,0.50942507464463,0.6680873725870649,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,DeepHit,EC,overall,AUC_p_365,0.5851812500013924,0.46038880200051335,0.7006187822203984,1980,20,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,DeepHit,EC,overall,AUC_p_730,0.6395824302435134,0.5549660495989788,0.7211308330140219,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,DeepHit,EC,overall,AUC_p_1095,0.622045155221808,0.5359252223305845,0.7083078792074365,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,DeepHit,EC,overall,Mean_AUC_1_2_3y,0.6156029451555712,0.5334190084047136,0.6949935931956635,1980,20,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,DeepHit,EC,overall,Brier_p_1095,0.10618637938262143,0.08384144115604464,0.12907999895308686,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,DeepHit,EC,overall,IBS_365_1095,0.08559180458295615,0.06796849750773531,0.10452745498326939,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,DeepSurv,EC,overall,Uno_p_1095,0.6357509675773594,0.5619019223333855,0.7085137667298222,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,DeepSurv,EC,overall,AUC_p_365,0.6581382115392383,0.5491826006049447,0.7644877798286861,1980,20,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,DeepSurv,EC,overall,AUC_p_730,0.674145350699808,0.5883613364693022,0.7552799456910937,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,DeepSurv,EC,overall,AUC_p_1095,0.6596912152107862,0.5757643646437584,0.7437542776169852,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,DeepSurv,EC,overall,Mean_AUC_1_2_3y,0.6639915924832774,0.5824924597627679,0.7437119222442631,1980,20,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,DeepSurv,EC,overall,Brier_p_1095,0.10654897946161565,0.08310136973159,0.1302605222983106,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,DeepSurv,EC,overall,IBS_365_1095,0.08292510607584033,0.06494437350412637,0.1011769537590063,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,TabularMLP,EC,overall,Uno_p_1095,0.6300791862815294,0.5525080261158601,0.7047908267910882,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,TabularMLP,EC,overall,AUC_p_365,0.638243823389863,0.5258948518169778,0.745773651430465,1980,20,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,TabularMLP,EC,overall,AUC_p_730,0.6707278111320771,0.5881933577717612,0.7494319303874943,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,TabularMLP,EC,overall,AUC_p_1095,0.6564891625339497,0.5757165074736009,0.7400219207495994,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,TabularMLP,EC,overall,Mean_AUC_1_2_3y,0.6551535990186299,0.5753266432146221,0.7305709454676693,1980,20,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,TabularMLP,EC,overall,Brier_p_1095,0.10422158933946926,0.07997112664055835,0.12833168603778383,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,TabularMLP,EC,overall,IBS_365_1095,0.08222356106135828,0.06377613653763715,0.1008589006184631,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,CoxPH,IEC,overall,Uno_p_1095,nan,,,0,2000,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,CoxPH,IEC,overall,AUC_p_365,nan,,,0,2000,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,CoxPH,IEC,overall,AUC_p_730,nan,,,0,2000,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,CoxPH,IEC,overall,AUC_p_1095,nan,,,0,2000,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,CoxPH,IEC,overall,Mean_AUC_1_2_3y,nan,,,0,2000,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,CoxPH,IEC,overall,Brier_p_1095,nan,,,0,2000,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,CoxPH,IEC,overall,IBS_365_1095,nan,,,0,2000,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,RSF,IEC,overall,Uno_p_1095,0.7397800696859766,0.6790461997307332,0.7970178000334712,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,RSF,IEC,overall,AUC_p_365,0.7320412178441257,0.6209062586686694,0.8263937311984061,1980,20,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,RSF,IEC,overall,AUC_p_730,0.7764421325995798,0.7079246567161559,0.8400994534953946,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,RSF,IEC,overall,AUC_p_1095,0.7729543430042423,0.7051136145843404,0.8345620820788833,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,RSF,IEC,overall,Mean_AUC_1_2_3y,0.7604792311493159,0.692789989428907,0.8238030153916865,1980,20,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,RSF,IEC,overall,Brier_p_1095,0.09982197684745955,0.07768493214418087,0.12139770229135065,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,RSF,IEC,overall,IBS_365_1095,0.07769520145514283,0.060380709410148115,0.09556469194390516,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,SVM,IEC,overall,Uno_p_1095,0.6742431730906816,0.598271962958793,0.7458107735599879,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,SVM,IEC,overall,AUC_p_365,0.7070290534551636,0.6017845981609278,0.8045823467634242,1980,20,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,SVM,IEC,overall,AUC_p_730,0.7044477969974138,0.6203224787415303,0.7833251344666959,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,SVM,IEC,overall,AUC_p_1095,0.6924325830048159,0.6047256952422625,0.7705927626624397,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,SVM,IEC,overall,Mean_AUC_1_2_3y,0.7013031444857978,0.6204549720238709,0.7735282581540742,1980,20,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,SVM,IEC,overall,Brier_p_1095,0.10143532608306483,0.0789449550210659,0.1251433224260072,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,SVM,IEC,overall,IBS_365_1095,0.08037744631800062,0.06249789139375026,0.09870820271586035,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,RegCox,IEC,overall,Uno_p_1095,0.6947269173154081,0.6246005765494195,0.7587686014334529,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,RegCox,IEC,overall,AUC_p_365,0.7376188423861694,0.6393853424374464,0.8167812658918234,1980,20,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,RegCox,IEC,overall,AUC_p_730,0.7422724656697299,0.6696735475380658,0.8095302851659542,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,RegCox,IEC,overall,AUC_p_1095,0.7277655353464905,0.6503154336967277,0.7966311605316662,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,RegCox,IEC,overall,Mean_AUC_1_2_3y,0.7358856144674633,0.6657813344043143,0.7974216884315205,1980,20,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,RegCox,IEC,overall,Brier_p_1095,0.1005278484742341,0.07808462589657435,0.12282061415028447,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,RegCox,IEC,overall,IBS_365_1095,0.07780241186663758,0.06090688987705831,0.09528811360000189,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,GBSA,IEC,overall,Uno_p_1095,0.6892044669218028,0.6216670750120805,0.7497773200079325,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,GBSA,IEC,overall,AUC_p_365,0.6997134553417337,0.6073197191541077,0.7859556406279591,1980,20,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,GBSA,IEC,overall,AUC_p_730,0.6991034738965795,0.6193656835869493,0.7695851292884743,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,GBSA,IEC,overall,AUC_p_1095,0.694090748587281,0.6148153681061181,0.767974605240996,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,GBSA,IEC,overall,Mean_AUC_1_2_3y,0.6976358926085314,0.6217828722179896,0.7632571645876348,1980,20,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,GBSA,IEC,overall,Brier_p_1095,0.10412652158602138,0.08172822428164336,0.12588938804099217,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,GBSA,IEC,overall,IBS_365_1095,0.08182623933540004,0.06416158322995204,0.1006025164200126,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,CoxBoost,IEC,overall,Uno_p_1095,0.7122137597491238,0.6418145038894005,0.7790524781028932,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,CoxBoost,IEC,overall,AUC_p_365,0.7467665649836454,0.6513990855178631,0.8280892038795649,1980,20,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,CoxBoost,IEC,overall,AUC_p_730,0.7655685342760404,0.6875796810505924,0.8391038979953078,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,CoxBoost,IEC,overall,AUC_p_1095,0.7394763976505317,0.6607736858343659,0.8132243368716889,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,CoxBoost,IEC,overall,Mean_AUC_1_2_3y,0.7506038323034058,0.6791267760586659,0.8159503340090704,1980,20,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,CoxBoost,IEC,overall,Brier_p_1095,0.0975983932810625,0.07623909023982962,0.11894714786889779,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,CoxBoost,IEC,overall,IBS_365_1095,0.07688310439822596,0.060067113524733456,0.0937808084620782,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,XGBoost-Cox,IEC,overall,Uno_p_1095,0.6799902869011246,0.6127671821585609,0.7417066342531518,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,XGBoost-Cox,IEC,overall,AUC_p_365,0.6874596558656804,0.5985858337154287,0.7717304058830954,1980,20,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,XGBoost-Cox,IEC,overall,AUC_p_730,0.71917342981426,0.645733355420324,0.7900667458169957,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,XGBoost-Cox,IEC,overall,AUC_p_1095,0.6961780363973931,0.621581806369109,0.7705027629162634,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,XGBoost-Cox,IEC,overall,Mean_AUC_1_2_3y,0.7009370406924443,0.6297794377262174,0.7670137824621385,1980,20,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,XGBoost-Cox,IEC,overall,Brier_p_1095,0.10499627459668308,0.08218305685454869,0.12702965579704537,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,XGBoost-Cox,IEC,overall,IBS_365_1095,0.08182191082231328,0.06392482160183884,0.10056858623133044,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,MLP,IEC,overall,Uno_p_1095,0.6700742751850277,0.5970306252814227,0.7380933972585616,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,MLP,IEC,overall,AUC_p_365,0.7046614965586445,0.5933627269067532,0.8055726794799744,1980,20,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,MLP,IEC,overall,AUC_p_730,0.7245784394483357,0.64747661333884,0.796663199848412,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,MLP,IEC,overall,AUC_p_1095,0.6983679682815758,0.6200292609111253,0.774613047410845,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,MLP,IEC,overall,Mean_AUC_1_2_3y,0.7092026347628521,0.6328573290877048,0.7813912185928612,1980,20,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,MLP,IEC,overall,Brier_p_1095,0.10145869389059707,0.07808830573343896,0.12460833032159735,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,MLP,IEC,overall,IBS_365_1095,0.07861484634133883,0.061157205072611735,0.09621325780186735,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,DeepHit,IEC,overall,Uno_p_1095,0.6384243383566187,0.5610814814723831,0.7088137189698898,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,DeepHit,IEC,overall,AUC_p_365,0.6687787081544899,0.5539740193999323,0.7717594017417276,1980,20,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,DeepHit,IEC,overall,AUC_p_730,0.689860784358155,0.6080096553052482,0.7671889579024721,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,DeepHit,IEC,overall,AUC_p_1095,0.6661770513515879,0.5843748327156737,0.747886223638442,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,DeepHit,IEC,overall,Mean_AUC_1_2_3y,0.6749388479547443,0.5974284075967189,0.7466326334383783,1980,20,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,DeepHit,IEC,overall,Brier_p_1095,0.1024521631028363,0.08179367716707354,0.12351621805313599,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,DeepHit,IEC,overall,IBS_365_1095,0.07972721695375133,0.06263918191925677,0.09733464774609789,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,DeepSurv,IEC,overall,Uno_p_1095,0.6718595362513327,0.6021896938823705,0.7379488483908436,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,DeepSurv,IEC,overall,AUC_p_365,0.6928636992211354,0.5845874036640297,0.7927845335533598,1980,20,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,DeepSurv,IEC,overall,AUC_p_730,0.7292582316711126,0.6554534552266701,0.7980827093484002,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,DeepSurv,IEC,overall,AUC_p_1095,0.7008678279138278,0.6234439810498539,0.776385968739238,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,DeepSurv,IEC,overall,Mean_AUC_1_2_3y,0.7076632529353586,0.6309397091370793,0.7789523127780061,1980,20,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,DeepSurv,IEC,overall,Brier_p_1095,0.10206048820299751,0.07920053313912588,0.12533700344531598,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,DeepSurv,IEC,overall,IBS_365_1095,0.07939042169179043,0.06211741784620724,0.0974857577547914,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,TabularMLP,IEC,overall,Uno_p_1095,0.6769133218246878,0.6102119088324243,0.7380926904093714,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,TabularMLP,IEC,overall,AUC_p_365,0.7121318210043932,0.6056119685845797,0.8058941272851008,1980,20,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,TabularMLP,IEC,overall,AUC_p_730,0.7219990557079616,0.6503466761787191,0.7878040337434069,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,TabularMLP,IEC,overall,AUC_p_1095,0.7097751595692406,0.6381201366046142,0.7768875502565609,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,TabularMLP,IEC,overall,Mean_AUC_1_2_3y,0.7146353454271984,0.6430751062196894,0.7807284927622179,1980,20,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,TabularMLP,IEC,overall,Brier_p_1095,0.1104421623598979,0.08399142155440154,0.13709479499183466,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,TabularMLP,IEC,overall,IBS_365_1095,0.0843714843254953,0.06511298391817455,0.10354088625244573,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,SurvPath,IEC,overall,Uno_p_1095,0.6677442191872865,0.5956926278903553,0.7348525173099505,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,SurvPath,IEC,overall,AUC_p_365,0.6658449439288727,0.5453145354060152,0.7763282053398989,1980,20,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,SurvPath,IEC,overall,AUC_p_730,0.7853688900328024,0.7119980414532759,0.8479979348042146,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,SurvPath,IEC,overall,AUC_p_1095,0.7440846663048128,0.668166462520687,0.816074468645324,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,SurvPath,IEC,overall,Mean_AUC_1_2_3y,0.731766166755496,0.6638655950791078,0.7976009284230947,1980,20,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,SurvPath,IEC,overall,Brier_p_1095,0.09893598582075869,0.07520465766713746,0.12291245676988878,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,SurvPath,IEC,overall,IBS_365_1095,0.07637544606107957,0.05930852681378741,0.09399268664680581,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,MMP,IEC,overall,Uno_p_1095,0.6735070150779376,0.6026561355814656,0.740321807441784,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,MMP,IEC,overall,AUC_p_365,0.7083158460667655,0.5979508869927049,0.8093680249765289,1980,20,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,MMP,IEC,overall,AUC_p_730,0.7662461930388268,0.6777130386032323,0.837778809158379,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,MMP,IEC,overall,AUC_p_1095,0.7423224786550822,0.6607541359781016,0.816473074322535,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,MMP,IEC,overall,Mean_AUC_1_2_3y,0.7389615059202249,0.6549121400955583,0.8097190536916212,1980,20,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,MMP,IEC,overall,Brier_p_1095,0.09803365562316595,0.07414411908745545,0.12250755269574676,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,MMP,IEC,overall,IBS_365_1095,0.07505638906850144,0.05753521980291652,0.09323563081834806,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,MOTCat,IEC,overall,Uno_p_1095,0.6597092169912948,0.585951451901976,0.7247323144058874,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,MOTCat,IEC,overall,AUC_p_365,0.6452837470145011,0.5311272495762261,0.75508789829334,1980,20,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,MOTCat,IEC,overall,AUC_p_730,0.7325976196555122,0.6498767209928609,0.802958621382487,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,MOTCat,IEC,overall,AUC_p_1095,0.7121791156400696,0.6358690039285094,0.7812432447288988,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,MOTCat,IEC,overall,Mean_AUC_1_2_3y,0.6966868274366943,0.6174543351933782,0.769174993198224,1980,20,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,MOTCat,IEC,overall,Brier_p_1095,0.1009245551688998,0.07711425708525343,0.12495348402542855,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,MOTCat,IEC,overall,IBS_365_1095,0.07819104606722221,0.06086282908757677,0.096333476954161,2000,0,2000,EXP060,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,CARE-DCM (Anchor50),IEC,overall,Uno_p_1095,0.7612115930617671,0.7062388562123845,0.8124041859864154,2000,0,2000,EXP059 saved curves,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,CARE-DCM (Anchor50),IEC,overall,AUC_p_365,0.7358005430269104,0.6439069758614864,0.823266517554974,1980,20,2000,EXP059 saved curves,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,CARE-DCM (Anchor50),IEC,overall,AUC_p_730,0.8053071562973738,0.743266056909933,0.8626447096766104,2000,0,2000,EXP059 saved curves,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,CARE-DCM (Anchor50),IEC,overall,AUC_p_1095,0.7939922533083076,0.7300897119351322,0.8520072341376068,2000,0,2000,EXP059 saved curves,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,CARE-DCM (Anchor50),IEC,overall,Mean_AUC_1_2_3y,0.7783666508775307,0.716893233835384,0.8377670236199235,1980,20,2000,EXP059 saved curves,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,CARE-DCM (Anchor50),IEC,overall,Brier_p_1095,0.0982965952476228,0.07662481523765093,0.11922766691111707,2000,0,2000,EXP059 saved curves,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,CARE-DCM (Anchor50),IEC,overall,IBS_365_1095,0.07647616694828711,0.059753890334739476,0.09367651697214976,2000,0,2000,EXP059 saved curves,"Missing full-fold result is NA; mean AUC is arithmetic, not iAUC"
+SCS,CoxPH,IEC,le35,Uno_p_1095,NA,NA,NA,NA,NA,NA,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,CoxPH,IEC,le35,AUC_p_1095,NA,NA,NA,NA,NA,NA,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,CoxPH,IEC,le35,Brier_p_1095,NA,NA,NA,NA,NA,NA,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,RSF,IEC,le35,Uno_p_1095,0.734957748729783,0.6594831193795582,0.8005816334627007,1988,12,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,RSF,IEC,le35,AUC_p_1095,0.754346577548111,0.673466192044382,0.8304839219720871,1988,12,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,RSF,IEC,le35,Brier_p_1095,0.10197016297779342,0.07759243087951123,0.12734908945759,2000,0,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,SVM,IEC,le35,Uno_p_1095,0.686284040901307,0.6027895746091825,0.768271256515424,1988,12,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,SVM,IEC,le35,AUC_p_1095,0.7047334923489811,0.6179818917959549,0.7828822182424413,1988,12,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,SVM,IEC,le35,Brier_p_1095,0.10077004056827588,0.0759116717102091,0.1276190266145842,2000,0,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,RegCox,IEC,le35,Uno_p_1095,0.6945877928737014,0.6151633339409908,0.7662612268903639,1988,12,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,RegCox,IEC,le35,AUC_p_1095,0.7277687749668801,0.6499431787522478,0.7978734655582395,1988,12,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,RegCox,IEC,le35,Brier_p_1095,0.10259712600659035,0.07722185418369461,0.12851506721740413,2000,0,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,GBSA,IEC,le35,Uno_p_1095,0.7153575243637672,0.6418481368859384,0.7825560312148593,1988,12,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,GBSA,IEC,le35,AUC_p_1095,0.7337418288326323,0.6546965184058328,0.8065394662070897,1988,12,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,GBSA,IEC,le35,Brier_p_1095,0.10397555369240555,0.0792123310944344,0.12928186142449796,2000,0,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,CoxBoost,IEC,le35,Uno_p_1095,0.733674627062945,0.6562454089631639,0.8027107558826182,1988,12,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,CoxBoost,IEC,le35,AUC_p_1095,0.7621295003927614,0.6817559976405069,0.8331754103098092,1988,12,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,CoxBoost,IEC,le35,Brier_p_1095,0.09944868471125554,0.07542822556969715,0.12453395220103262,2000,0,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,XGBoost-Cox,IEC,le35,Uno_p_1095,0.7076681759847254,0.6362455347772387,0.7721891833581347,1988,12,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,XGBoost-Cox,IEC,le35,AUC_p_1095,0.7276741114169528,0.6501952252382344,0.8042308597797516,1988,12,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,XGBoost-Cox,IEC,le35,Brier_p_1095,0.10519597990743805,0.0797399068489204,0.13116239906850466,2000,0,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,MLP,IEC,le35,Uno_p_1095,0.6827689918202368,0.6054242414700918,0.760308373607678,1988,12,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,MLP,IEC,le35,AUC_p_1095,0.713705826886906,0.6340142846610937,0.7900985201951031,1988,12,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,MLP,IEC,le35,Brier_p_1095,0.10384712044667117,0.07851294799485815,0.13110729422889045,2000,0,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,DeepHit,IEC,le35,Uno_p_1095,0.6607654835993574,0.5740755650868521,0.7390182978146913,1988,12,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,DeepHit,IEC,le35,AUC_p_1095,0.6954131446722037,0.6169742540782845,0.7729767833956779,1988,12,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,DeepHit,IEC,le35,Brier_p_1095,0.1040165303255326,0.08042536977695547,0.12828774418818148,2000,0,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,DeepSurv,IEC,le35,Uno_p_1095,0.6908464342766384,0.615529384373296,0.7621507964194268,1988,12,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,DeepSurv,IEC,le35,AUC_p_1095,0.7315819503420034,0.661142738040125,0.7983739550232801,1988,12,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,DeepSurv,IEC,le35,Brier_p_1095,0.10412802243009886,0.07852856849248496,0.13152385523276502,2000,0,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,TabularMLP,IEC,le35,Uno_p_1095,0.6781606181238693,0.6014257517848566,0.7506196146208948,1988,12,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,TabularMLP,IEC,le35,AUC_p_1095,0.7227817473416756,0.6516843516445577,0.789361094331572,1988,12,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,TabularMLP,IEC,le35,Brier_p_1095,0.1135288049296019,0.0837589749206582,0.144576790561802,2000,0,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,SurvPath,IEC_tokens,le35,Uno_p_1095,0.6648082847831107,0.5781298590238405,0.7445571651481183,1988,12,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,SurvPath,IEC_tokens,le35,AUC_p_1095,0.73327271681545,0.6498796780272298,0.8095814489972454,1988,12,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,SurvPath,IEC_tokens,le35,Brier_p_1095,0.10194348895032901,0.07547918014321339,0.12967053866898948,2000,0,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,MMP,IEC_tokens,le35,Uno_p_1095,0.6788924822406761,0.5983970322105486,0.753882100219124,1988,12,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,MMP,IEC_tokens,le35,AUC_p_1095,0.7465219324811176,0.646461387895257,0.8345895127659373,1988,12,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,MMP,IEC_tokens,le35,Brier_p_1095,0.1001673462294026,0.07298363707176604,0.12821381466207435,2000,0,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,MOTCat,IEC_tokens,le35,Uno_p_1095,0.6615423127212213,0.5778484790658461,0.7414363048927546,1988,12,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,MOTCat,IEC_tokens,le35,AUC_p_1095,0.6967533265678946,0.6045209609791791,0.7772510479267217,1988,12,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,MOTCat,IEC_tokens,le35,Brier_p_1095,0.10271479113745847,0.07495921477905973,0.13161111643856543,2000,0,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,CoxPH,IEC,gt35,Uno_p_1095,NA,NA,NA,NA,NA,NA,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,CoxPH,IEC,gt35,AUC_p_1095,NA,NA,NA,NA,NA,NA,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,CoxPH,IEC,gt35,Brier_p_1095,NA,NA,NA,NA,NA,NA,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,RSF,IEC,gt35,Uno_p_1095,0.7177934070291475,0.5831737639648497,0.8447877568342569,846,1154,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,RSF,IEC,gt35,AUC_p_1095,0.8720981648710678,0.7661942723027334,1.0,836,1164,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,RSF,IEC,gt35,Brier_p_1095,0.08008132683633062,0.03973830146146542,0.12953553534542667,2000,0,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,SVM,IEC,gt35,Uno_p_1095,0.5370546211643872,0.3380419956229339,0.7710534296530333,846,1154,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,SVM,IEC,gt35,AUC_p_1095,0.7018285684725557,0.5336470138195415,0.9432222361523902,836,1164,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,SVM,IEC,gt35,Brier_p_1095,0.07934964563654535,0.03453510799567133,0.13411690786697011,2000,0,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,RegCox,IEC,gt35,Uno_p_1095,0.5627339386791779,0.3673278579845879,0.7528080319165542,846,1154,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,RegCox,IEC,gt35,AUC_p_1095,0.7502040134077623,0.5882579534743547,0.9665503067106627,836,1164,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,RegCox,IEC,gt35,Brier_p_1095,0.08057773338517038,0.03610959105155997,0.13412387954138927,2000,0,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,GBSA,IEC,gt35,Uno_p_1095,0.5358278000244383,0.3595759600855833,0.7513589300219483,846,1154,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,GBSA,IEC,gt35,AUC_p_1095,0.6685176489015314,0.5015450257864823,0.8771037363253547,836,1164,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,GBSA,IEC,gt35,Brier_p_1095,0.09187895798681507,0.04715494835907614,0.14533716650322423,2000,0,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,CoxBoost,IEC,gt35,Uno_p_1095,0.5313417619240496,0.3299903471445923,0.7446419218425079,846,1154,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,CoxBoost,IEC,gt35,AUC_p_1095,0.7493711787136388,0.5875810511396954,0.9716638887813535,836,1164,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,CoxBoost,IEC,gt35,Brier_p_1095,0.07935428260936842,0.03672997494994074,0.13230698177822778,2000,0,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,XGBoost-Cox,IEC,gt35,Uno_p_1095,0.5729752291584645,0.4138184079584293,0.7679767975136294,846,1154,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,XGBoost-Cox,IEC,gt35,AUC_p_1095,0.6953944617619634,0.5413606029406993,0.8953634800085013,836,1164,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,XGBoost-Cox,IEC,gt35,Brier_p_1095,0.09284601948879219,0.04917595517362754,0.1442963046851848,2000,0,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,MLP,IEC,gt35,Uno_p_1095,0.5744070125760742,0.36946011875430257,0.7650309472598805,846,1154,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,MLP,IEC,gt35,AUC_p_1095,0.7618095092540418,0.6250860928379937,0.95,836,1164,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,MLP,IEC,gt35,Brier_p_1095,0.08164892005810591,0.038599794724087776,0.13283615101885873,2000,0,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,DeepHit,IEC,gt35,Uno_p_1095,0.516291152995271,0.2953781761763316,0.7357749788719053,846,1154,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,DeepHit,IEC,gt35,AUC_p_1095,0.6634300766117693,0.46089224305738113,0.8623835357608348,836,1164,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,DeepHit,IEC,gt35,Brier_p_1095,0.08392101868146414,0.04213666185115291,0.13444198360117826,2000,0,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,DeepSurv,IEC,gt35,Uno_p_1095,0.5323862584343042,0.31629568226278665,0.7264155073984166,846,1154,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,DeepSurv,IEC,gt35,AUC_p_1095,0.7256433478085176,0.5952281298903642,0.8902154723472221,836,1164,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,DeepSurv,IEC,gt35,Brier_p_1095,0.08566838906246757,0.03890957628745704,0.14248424734886092,2000,0,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,TabularMLP,IEC,gt35,Uno_p_1095,0.6266327942627711,0.45002907195085456,0.8024799270095815,846,1154,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,TabularMLP,IEC,gt35,AUC_p_1095,0.812293900160876,0.6462234381499363,0.9522731117881394,836,1164,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,TabularMLP,IEC,gt35,Brier_p_1095,0.09137424220331383,0.042122458399070126,0.14835742031646512,2000,0,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,SurvPath,IEC_tokens,gt35,Uno_p_1095,0.609716871086011,0.4196026000510007,0.7790225088442994,846,1154,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,SurvPath,IEC_tokens,gt35,AUC_p_1095,0.8160796247180178,0.6781211512013755,0.9753472222222223,836,1164,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,SurvPath,IEC_tokens,gt35,Brier_p_1095,0.08047069010284082,0.03502398635711507,0.13558555561935973,2000,0,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,MMP,IEC_tokens,gt35,Uno_p_1095,0.588731150858929,0.40645419582133163,0.7674224203566513,846,1154,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,MMP,IEC_tokens,gt35,AUC_p_1095,0.7944049049235257,0.6537782349414958,0.9501224347364449,836,1164,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,MMP,IEC_tokens,gt35,Brier_p_1095,0.07981556380294608,0.03485111369623244,0.1349050999301227,2000,0,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,MOTCat,IEC_tokens,gt35,Uno_p_1095,0.6425867900717126,0.44169502487639845,0.8150792254511597,846,1154,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,MOTCat,IEC_tokens,gt35,AUC_p_1095,0.8666390818995389,0.7105554946369623,1.0,836,1164,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,MOTCat,IEC_tokens,gt35,Brier_p_1095,0.08625452632689151,0.037565879167277355,0.14309568293804903,2000,0,2000,EXP060,Exploratory EF subgroup; invalid bootstrap draws retained
+SCS,CARE-DCM (Anchor50),IEC,le35,Uno_p_1095,0.7576909681485091,0.6903949543007908,0.8180506793180439,1988,12,2000,EXP059,Exploratory; EF>35 intervals condition on few valid draws
+SCS,CARE-DCM (Anchor50),IEC,le35,AUC_p_1095,0.7877309617999392,0.7156769306761519,0.8523104753495909,1988,12,2000,EXP059,Exploratory; EF>35 intervals condition on few valid draws
+SCS,CARE-DCM (Anchor50),IEC,le35,Brier_p_1095,0.10033266031098578,0.07642577685880826,0.1250263495387488,2000,0,2000,EXP059,Exploratory; EF>35 intervals condition on few valid draws
+SCS,CARE-DCM (Anchor50),IEC,gt35,Uno_p_1095,0.6994949847289027,0.5528553729462475,0.838848814542233,846,1154,2000,EXP059,Exploratory; EF>35 intervals condition on few valid draws
+SCS,CARE-DCM (Anchor50),IEC,gt35,AUC_p_1095,0.8458559741809168,0.7269870305343168,0.9973972171898086,836,1164,2000,EXP059,Exploratory; EF>35 intervals condition on few valid draws
+SCS,CARE-DCM (Anchor50),IEC,gt35,Brier_p_1095,0.07962770027832457,0.03916662461952288,0.12916363958639687,2000,0,2000,EXP059,Exploratory; EF>35 intervals condition on few valid draws

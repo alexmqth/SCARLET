@@ -1,0 +1,8 @@
+# Core dependencies matching manuscript Methods (Python 3.12)
+numpy>=2.2.0,<3.0
+scipy>=1.15.0
+scikit-learn>=1.7.0
+scikit-survival>=0.25.0
+xgboost>=3.2.0
+torch>=2.9.0
+threadpoolctl>=3.5.0
